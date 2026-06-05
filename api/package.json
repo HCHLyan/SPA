@@ -1,0 +1,21 @@
+{
+  "name": "taskflowspa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TaskFlowSPA — A Vanilla JavaScript SPA for task management with localStorage persistence and JSON Server API.",
+  "author": "Lyan Víctor Páez Arévalo",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.8",
+    "sweetalert2": "^11.21.0",
+    "tailwindcss": "^4.1.8"
+  }
+}

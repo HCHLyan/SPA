@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "name": "lyan",
+      "lastName": "paez",
+      "email": "lyanpaez@gmail.com",
+      "password": "123456",
+      "role": "ADMIN",
+      "id": "2i5chGe0s-8"
+    },
+    {
+      "name": "javier",
+      "lastName": "combita",
+      "email": "jacom@hotmail.com",
+      "password": "1234",
+      "role": "USER",
+      "id": "NpuBBJwDXMQ"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Estudiar JavaScript ES6+",
+      "description": "Repasar arrow functions, destructuring, Promises y async/await.",
+      "status": "En progreso",
+      "date": "2026-06-10",
+      "userId": "2i5chGe0s-8",
+      "id": "8XYdijQH060"
+    },
+    {
+      "title": "Aprobar prueba de desempeño",
+      "description": "Preparar el proyecto final del módulo 3 con todas las funcionalidades.",
+      "status": "Pendiente",
+      "date": "2026-06-15",
+      "userId": "2i5chGe0s-8",
+      "id": "0m1Ye9qRTNk"
+    },
+    {
+      "title": "Revisar Fetch API",
+      "description": "Practicar GET, POST, PUT y DELETE con json-server.",
+      "status": "Completada",
+      "date": "2026-06-05",
+      "userId": "NpuBBJwDXMQ",
+      "id": "tbdprID8Rm4"
+    },
+    {
+      "title": "Documentar el proyecto SPA",
+      "description": "Actualizar el README con instrucciones de instalación y descripción técnica.",
+      "status": "Pendiente",
+      "date": "2026-06-20",
+      "userId": "NpuBBJwDXMQ",
+      "id": "sdd5CBXHszk"
+    } 
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
